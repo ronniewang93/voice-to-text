@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+logs/
+*.log
+
+# 本地配置（仓库提供 config.example.json）
+pi-extension/config.json

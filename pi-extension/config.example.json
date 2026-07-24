@@ -1,0 +1,10 @@
+{
+  "asrUrl": "http://127.0.0.1:9877",
+  "listenHost": "127.0.0.1",
+  "listenPort": 9878,
+  "autoSend": false,
+  "language": "zh",
+  "audioDevice": ":0",
+  "autoStartService": true,
+  "serviceDir": "~/voice-to-text/voice-asr"
+}
